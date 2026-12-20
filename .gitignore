@@ -1,3 +1,6 @@
 
 # Zone.Identifier (Windows MotW の代替ストリームが WSL で実ファイル化したもの)
 *:Zone.Identifier
+
+# auto-added by cleanup 2026-12-20
+dist/
